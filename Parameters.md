@@ -1,13 +1,11 @@
 # Parameter files description
 
 ## Source file
-Source file intends to describe table resources location, it should be on csv format, and composed to ad minimum two columns named tableName and sourcePath.
+Source file describes table resources location, it should be on csv format, and composed to ad minimum two columns named tableName and sourcePath.
 
 | tableName  | sourcePath  | 
 |---|---|
-|name of source table used : 1. to generate source table list and to describe transformations in wrangler parameter file    | table location   |
-
-**Notice** to get new empty source file you can use the get_source_(directory_location)
+|name of source table used : to generate source table list and to describe transformations in wrangler parameter file    | table location   |
 
 ## Wrangler parameters
 
@@ -27,4 +25,5 @@ Source file intends to describe table resources location, it should be on csv fo
 
 #### Some usefull contraint transformation and management were added to the package 
 *nb:1* : **positive**, **uniqueness**, **boolean**, **as.ID** ([see for more details](https://github.com/melissachamary/RDataWrangler/wiki/Tutorial-:-train-data-set#fill-wrangler-parameter-file))
+
 *nb:2* : **generateKey** ([see for more details](https://github.com/melissachamary/RDataWrangler/wiki/Tutorial-:-train-data-set#fill-wrangler-parameter-file))
