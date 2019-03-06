@@ -25,6 +25,6 @@ Source file intends to describe table resources location, it should be on csv fo
 |  **ref_field**|            foreign key field           |                                                              ----                                                             |
 |  **ref_fail**   |    foreign key constraint management   | three management options are available **flag** exception in new column, **delete** data in column and both (**delete_flag**) |
 
-#### Some usefull contraint transformation and management were added to the package
-*nb:1* : **positive**, **uniqueness**, **boolean**, **as.ID** (see documentation or tutorial for more details)
-*nb:2* : **generateKey** (see documentation for more details)
+#### Some usefull contraint transformation and management were added to the package 
+*nb:1* : **positive**, **uniqueness**, **boolean**, **as.ID** ([see for more details](https://github.com/melissachamary/RDataWrangler/wiki/Tutorial-:-train-data-set#fill-wrangler-parameter-file))
+*nb:2* : **generateKey** ([see for more details](https://github.com/melissachamary/RDataWrangler/wiki/Tutorial-:-train-data-set#fill-wrangler-parameter-file))
