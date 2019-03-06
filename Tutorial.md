@@ -1,7 +1,5 @@
 ## I Create parameter files
 *For more detail about parameter please referes to **parameter** wiki page*
-
-Notice, if *folder_path* is empty for both function, only the corresponding R data frame will be generated
 1. Source file 
 `get_sources_file(folder = ...)` create empty source_data.csv in directory path
 2. Wrangler file 
