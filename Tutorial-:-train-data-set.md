@@ -1,4 +1,4 @@
-## create parameter files
+## I Create parameter files
 *For more detail about parameter please referes to **parameter** wiki page*
 
 Notice, if *folder_path* is empty for both function, only the corresponding R data frame will be generated
@@ -9,7 +9,7 @@ Notice, if *folder_path* is empty for both function, only the corresponding R da
 
 Notice, if *folder* argument is empty, only the corresponding R data frame will be generated
 
-## fill wrangler parameter file 
+## II Fill wrangler parameter file 
 ### project specific function
 #### mapping function
 `generateKey` : generate indice identifier of unique data.table column subset
@@ -26,7 +26,7 @@ Notice, if *folder* argument is empty, only the corresponding R data frame will 
 1. Each target table should have one unique `as.ID` constrain column (error if not)
 2. Each target table are created in same order that indicate in the wrangler file; constraint are checked during the creation. If one table (A) referes to another (B) (foreign key constraint); table B should be declared before table A.
 
-### call wrangler
+### III Call wrangler
 `wrangle.Files(wrangler_parameter =... ,sources_file =...)`
 * `wrangler_parameter` argument accepts both csv and excel format but only read the first sheet
 * `sources_file` argument only accepts csv format
