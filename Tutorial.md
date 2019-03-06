@@ -25,7 +25,8 @@ Notice, if *folder* argument is empty, only the corresponding R data frame will 
 2. Each target table are created in same order that indicate in the wrangler file; constraint are checked during the creation. If one table (A) referes to another (B) (foreign key constraint); table B should be declared before table A.
 
 ### III Call wrangler
-`wrangle.Files(wrangler_parameter =... ,sources_file =...)`
+`wrangle.Files(wrangler_parameter =... ,sources_file =...)` 
 * `wrangler_parameter` argument accepts both csv and excel format but only read the first sheet
 * `sources_file` argument only accepts csv format
+If process is completed, list of data.table will be returned by the function
 Notice that each exception is documented and indicate the target table and target field raised by the exception. 
