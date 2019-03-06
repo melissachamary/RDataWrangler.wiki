@@ -7,7 +7,7 @@ The main wrangler process function transforms source data frame and checks const
 - parameter empty generation files 
 - wrangler process with wrangler description consistency checking, both primary key (single & composed) and foreign key checking with custom management
 - useful function to check field constraint (as positive, uniqueness, etc.)
-This is a beta version tested on small artefactual data set (XXXX)
+This is a beta version tested on small artefactual data set [train data set](https://github.com/melissachamary/RDataWrangler/tree/master/data-test/train-set)
 ### R Dependancies
 - readxsl
 - data.table
